@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "gxsXE43U2lhqay2sPgJh2xZBGiZ+vrk67upC3t/sMEI=",
+  "Source": "SalesAIChatbot",
+  "BasePath": "_content/SalesAIChatbot",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "SalesAIChatbot\\wwwroot",
+      "Source": "SalesAIChatbot",
+      "ContentRoot": "D:\\Suntec\\SalesAIChatbot\\wwwroot\\",
+      "BasePath": "_content/SalesAIChatbot",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\Suntec\\SalesAIChatbot\\wwwroot\\index.html",
+      "SourceId": "SalesAIChatbot",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Suntec\\SalesAIChatbot\\wwwroot\\",
+      "BasePath": "_content/SalesAIChatbot",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9waiefk3o3",
+      "Integrity": "V46AgJLRCKrwRbw88GDQK8O5HuUSL3F03TnWLR9P9uk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "index.9waiefk3o3.html",
+      "AssetFile": "D:\\Suntec\\SalesAIChatbot\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3272"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"V46AgJLRCKrwRbw88GDQK8O5HuUSL3F03TnWLR9P9uk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 16 Mar 2026 18:23:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9waiefk3o3"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-V46AgJLRCKrwRbw88GDQK8O5HuUSL3F03TnWLR9P9uk="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "D:\\Suntec\\SalesAIChatbot\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3272"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"V46AgJLRCKrwRbw88GDQK8O5HuUSL3F03TnWLR9P9uk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 16 Mar 2026 18:23:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-V46AgJLRCKrwRbw88GDQK8O5HuUSL3F03TnWLR9P9uk="
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sales AI Chatbot</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg,#4facfe,#00f2fe);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #chat {
+            width: 700px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        #messages {
+            height: 400px;
+            overflow: auto;
+            border-radius: 8px;
+            background: #f9f9f9;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        .user {
+            background: #4facfe;
+            color: white;
+            padding: 10px;
+            border-radius: 10px;
+            margin: 5px;
+            width: fit-content;
+            max-width: 80%;
+        }
+
+        .bot {
+            background: #e9ecef;
+            padding: 10px;
+            border-radius: 10px;
+            margin: 5px;
+            width: fit-content;
+            max-width: 80%;
+        }
+
+        #inputArea {
+            display: flex;
+            gap: 10px;
+        }
+
+        input {
+            flex: 1;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        button {
+            background: #4facfe;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+            button:hover {
+                background: #2c8ef4;
+            }
+    </style>
+
+</head>
+
+<body>
+
+    <div id="chat">
+
+        <h2>🤖 Sales AI Chatbot</h2>
+
+        <div id="messages"></div>
+
+        <div id="inputArea">
+            <input id="question" placeholder="Ask about sales data..." />
+            <button onclick="ask()">Send</button>
+        </div>
+
+    </div>
+
+    <script>
+
+        async function ask() {
+
+            let input = document.getElementById("question")
+            let q = input.value.trim()
+
+            if (q === "") return
+
+            document.getElementById("messages").innerHTML +=
+                `<div class="user"><b>You:</b> ${q}</div>`
+
+            let res = await fetch("/api/chat?question=" + encodeURIComponent(q))
+            let ans = await res.text()
+
+            document.getElementById("messages").innerHTML +=
+                `<div class="bot"><b>Bot:</b> ${ans}</div>`
+
+            // clear input
+            input.value = ""
+
+            // scroll to bottom
+            document.getElementById("messages").scrollTop =
+                document.getElementById("messages").scrollHeight
+        }
+
+        // ENTER key support
+        document.getElementById("question").addEventListener("keypress", function (e) {
+            if (e.key === "Enter") {
+                ask()
+            }
+        })
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+Question,Intent
+what is seller price,PriceQuery
+show seller price,PriceQuery
+tell seller price,PriceQuery
+display seller price,PriceQuery
+show highest seller price,PriceQuery
+maximum seller price,PriceQuery
+price of product,PriceQuery
+what is the product price,PriceQuery
+show live seller price,PriceQuery
+live price of product,PriceQuery
+how many items available,StockQuery
+show available quantity,StockQuery
+total stock available,StockQuery
+inventory count,StockQuery
+show stock,StockQuery
+what is stock quantity,StockQuery
+items available in stock,StockQuery
+show total inventory,StockQuery
+which marketplace sells this item,MarketplaceQuery
+show marketplace name,MarketplaceQuery
+list marketplaces,MarketplaceQuery
+where is product sold,MarketplaceQuery
+marketplace list,MarketplaceQuery
+display marketplaces,MarketplaceQuery
+show product name,ProductQuery
+what is item title,ProductQuery
+display item title,ProductQuery
+product list,ProductQuery
+show products,ProductQuery
+tell product name,ProductQuery
+show item condition,ConditionQuery
+what is product condition,ConditionQuery
+product condition,ConditionQuery
+is item new or used,ConditionQuery
+display item condition,ConditionQuery
+what is handling time,HandlingQuery
+show handling time,HandlingQuery
+average handling time,HandlingQuery
+delivery handling time,HandlingQuery
+product handling time,HandlingQuery
+what currency is used,CurrencyQuery
+show currency code,CurrencyQuery
+currency used for product,CurrencyQuery
+display currency code,CurrencyQuery
+show seller name,SellerQuery
+who is the seller,SellerQuery
+seller details,SellerQuery
+display sellers,SellerQuery
+list sellers,SellerQuery
+show highest priced product,HighestPriceQuery
+most expensive product,HighestPriceQuery
+which item has highest price,HighestPriceQuery
+show lowest priced product,LowestPriceQuery
+cheapest product,LowestPriceQuery
+which item has lowest price,LowestPriceQuery
+show total products,TotalProductQuery
+how many products exist,TotalProductQuery
+count total products,TotalProductQuery
+show customers,CustomerQuery
+list customers,CustomerQuery
+display customer id,CustomerQuery
+which customers exist,CustomerQuery
+show products of customer,CustomerProductQuery
+products for customer,CustomerProductQuery
+customer product list,CustomerProductQuery
+what products belong to customer,CustomerProductQuery
+stock for customer,CustomerStockQuery
+customer stock,CustomerStockQuery
+inventory for customer,CustomerStockQuery
+quantity for customer,CustomerStockQuery
+total spending of customer,CustomerSpendingQuery
+how much customer spent,CustomerSpendingQuery
+customer purchase value,CustomerSpendingQuery
+customer total purchase,CustomerSpendingQuery

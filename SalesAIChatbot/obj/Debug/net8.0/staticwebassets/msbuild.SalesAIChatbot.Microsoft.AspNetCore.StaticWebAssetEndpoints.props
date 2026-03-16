@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/SalesAIChatbot/index.9waiefk3o3.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"9waiefk3o3"},{"Name":"integrity","Value":"sha256-V46AgJLRCKrwRbw88GDQK8O5HuUSL3F03TnWLR9P9uk="},{"Name":"label","Value":"_content/SalesAIChatbot/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"3272"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022V46AgJLRCKrwRbw88GDQK8O5HuUSL3F03TnWLR9P9uk=\u0022"},{"Name":"Last-Modified","Value":"Mon, 16 Mar 2026 18:23:50 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SalesAIChatbot/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-V46AgJLRCKrwRbw88GDQK8O5HuUSL3F03TnWLR9P9uk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"3272"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022V46AgJLRCKrwRbw88GDQK8O5HuUSL3F03TnWLR9P9uk=\u0022"},{"Name":"Last-Modified","Value":"Mon, 16 Mar 2026 18:23:50 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

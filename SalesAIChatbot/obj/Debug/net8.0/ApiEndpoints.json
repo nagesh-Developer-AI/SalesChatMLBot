@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "SalesAIChatbot.Controllers.ChatController",
+    "Method": "Ask",
+    "RelativePath": "api/chat",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "question",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
